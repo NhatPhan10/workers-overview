@@ -27,11 +27,26 @@ and never touches a chat.
 Hermes Desktop → Settings → Plugins → install from Git:
 
 ```
-NhatPhan10/hermes-workers-overview
+NhatPhan10/workers-overview
 ```
 
 or copy the folder to `<hermes home>/desktop-plugins/workers-overview/` with
 `plugin.js` at its root, then `Ctrl+K` → *Reload desktop plugins*.
+
+Installing from Git may need a full app restart before the row shows up; a
+hand-copied folder needs the reload command.
+
+## Reopening the pane after you close it
+
+Closing the pane removes it from the saved layout, and a plugin cannot put its
+own pane back (the SDK only registers surfaces). Use the app's own door:
+
+1. `Ctrl/Cmd+K` → **Toggle layout edit mode** (default shortcut `Ctrl+Shift+\`).
+2. Hidden panes appear faded in the grid — drag **Workers** back to the right column.
+3. Run the command again to leave edit mode; the layout is saved.
+
+The sidebar **Workers** row and `Ctrl+K` → "Workers: mở tổng quan worker" still
+open the same content as a full page, no pane needed.
 
 ## Limits
 
