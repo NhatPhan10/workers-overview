@@ -1,0 +1,11 @@
+name: workers-overview
+version: "0.2.0"
+description: "Orca-style overview of running workers: which chats still have subagents or background processes, on which repo/branch, with one click to jump in."
+author: ATin
+category: desktop
+requires_hermes: ">=0.23.0"
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
